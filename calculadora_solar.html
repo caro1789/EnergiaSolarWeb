@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Solar - Energía Renovable</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html">Inicio Solar</a>
+                <a href="calculadora_solar.html" class="active">Calculadora Solar</a>
+                <a href="dashboard_solar.html">Dashboard Solar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="calculadora" class="info-section light-bg">
+            <div class="container">
+                <h2>Calculadora de Potencial de Energía Renovable </h2>
+                <p class="section-description">Ingresa tu consumo eléctrico mensual para estimar el porcentaje de energía renovable que podrías generar o que se usa en tu comunidad. </p>
+                
+                <div class="form-container">
+                    <form id="solarCalculatorForm">
+                        <div class="form-group">
+                            <label for="consumoElectrico">Consumo Eléctrico Mensual Total (kWh):</label>
+                            <input type="number" id="consumoElectrico" name="consumoElectrico" placeholder="Ej: 300" required min="0">
+                        </div>
+                        <button type="submit" class="btn-primary">Calcular Porcentaje Renovable</button>
+                    </form>
+
+                    <div id="results" class="results-box">
+                        <h3>Resultados de la Estimación:</h3>
+                        <p>Capacidad Instalada de Energía Renovable Total: <span id="capacidadInstalada">--</span> kW</p>
+                        <p>Producción Anual Estimada de Energía Renovable: <span id="produccionAnual">--</span> kWh</p>
+                        <p>Porcentaje de Energía Renovable en tu Consumo: <span id="porcentajeRenovable">--</span> %</p>
+                        <p class="disclaimer">
+                            *Este cálculo es una estimación basada en datos globales de capacidad instalada de energías renovables (eólica, solar, hidroeléctrica, geotérmica, etc.) y una simplificación de la producción anual. 
+                            Los resultados reales pueden variar según tu ubicación específica, las horas de sol, la eficiencia de los paneles y la disponibilidad de otras fuentes renovables.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+    <section id="datos-historicos" class="info-section dark-bg">
+            <div class="container">
+                <h2>Datos Históricos de Energía Renovable en Colombia</h2>
+                <p class="section-description">Visualiza la producción histórica de energía renovable por fuente en Colombia en el periodo 1965 a 2021.</p>
+                <div class="table-container">
+                    <table id="datosTabla">
+                        <thead>
+                            <tr>
+                                <th>Año</th>
+                                <th>Biomasa (TWh)</th>
+                                <th>Solar (TWh)</th>
+                                <th>Eólica (TWh)</th>
+                                <th>Hidro (TWh)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Proyecto de Energía Solar. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+<script src="js/calculadora_script.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energía Solar: Iluminando el Futuro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#Inicio" class="active">Inicio</a>
+                <a href="#que-es">¿Qué es la energia Solar?</a>
+                <a href="#tipos">Tipos</a>
+                <a href="#componentes">Componentes FV</a>
+                <a href="#ventajas">Ventajas y Desafíos</a>
+                <a href="calculadora_solar.html">Calculadora</a>
+                <a href="dashboard_solar.html">Dashboard</a>
+                </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="Inicio" class="inicio-solar">
+            <div class="container">
+                <h1>Energía Solar: La Fuente Inagotable del Mañana</h1>
+                <p>Descubre cómo el poder del sol se transforma en electricidad limpia y sostenible para tu hogar y el mundo.</p>
+                <a href="#que-es" class="botonExplorar">Explorar más</a>
+            </div>
+        </section>
+
+        <section id="que-es" class="info-section light-bg">
+            <div class="container">
+                <h2>¿Qué es la Energía Solar?</h2>
+                <div class="content-columns">
+                    <div class="col-text">
+                        <p>La energía solar es la energía radiante generada por el Sol. 
+                            Es la fuente de energía más abundante y limpia que tenemos a
+                             nuestra disposición, resultado de las reacciones de fusión 
+                             nuclear que ocurren constantemente en el núcleo solar.</p>
+                        <p>Esta energía viaja a través del espacio en forma de luz y calor, y puede ser convertida en otras formas de energía útiles aquí en la Tierra, principalmente electricidad (fotovoltaica) y calor (térmica).</p>
+                        <a href="historia_energia_solar.html" class="btn-primary">Ver la historia de la energia solar</a>
+                    </div>
+                    <div class="col-image">
+                        <img src="imagenes/energia_solar.jpg" alt="Representación del sol" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tipos" class="info-section dark-bg">
+            <div class="container">
+                <h2>Formas de Aprovechamiento de la Energía Solar</h2>
+                <div class="types-grid">
+                    <div class="type-card">
+                        <h3>Energía Solar Fotovoltaica (FV)</h3>
+                        <img src="imagenes/PanelesSolaresFV.jpg" alt="Panel solar fotovoltaico" class="img-card">
+                        <p>Convierte directamente la luz solar en electricidad utilizando paneles con células fotovoltaicas, generalmente de silicio. Es la forma más común y de rápido crecimiento para la generación eléctrica.</p>
+                    </div>
+                    <div class="type-card">
+                        <h3>Energía Solar Térmica (Termosolar)</h3>
+                        <img src="imagenes/calentadorAguaTermosolar.jpg" alt="Calentador de agua solar" class="img-card">
+                        <p>Aprovecha el calor del sol para calentar un fluido (generalmente agua), que luego se utiliza para calefacción de espacios, agua caliente sanitaria o para generar electricidad en grandes plantas de concentración solar (CSP).</p>
+                    </div>
+                </div>
+                <div class="info-block">
+                    <h3>El Efecto Fotovoltaico: La Magia de la Luz en Electricidad</h3>
+                    <p>El efecto fotovoltaico es el fenómeno central en la generación de electricidad a partir de la luz solar. Ocurre cuando los fotones (partículas de luz) del sol impactan en las células solares fabricadas con materiales semiconductores (como el silicio). Al impactar, estos fotones excitan los electrones del material, liberándolos y poniéndolos en movimiento. Este flujo de electrones crea una corriente eléctrica continua (DC), que es la base de cómo un panel solar produce energía. Es un proceso silencioso y limpio.</p>
+                    <img src="imagenes/efecto_fv_diagrama.jpg" alt="Diagrama del efecto fotovoltaico" class="img-fluid diagram-img">
+                </div>
+            </div>
+        </section>
+
+        <section id="componentes" class="info-section light-bg">
+            <div class="container">
+                <h2>Componentes Clave de un Sistema Fotovoltaico Típico</h2>
+                <div class="components-grid">
+                    <div class="component-item">
+                        <img src="imagenes/iconoPanelSolar.jpg" alt="Icono Panel Solar">
+                        <h4>Paneles Solares (Módulos FV)</h4>
+                        <p>Son los encargados de captar la luz solar y convertirla en corriente eléctrica continua (DC).</p>
+                        <a href="paneles_solares.html" class="btn-primary">Ver más</a>
+                    </div>
+                    <div class="component-item">
+                        <img src="imagenes/inversorSolar.jpg" alt="Icono Inversor">
+                        <h4>Inversor Solar</h4>
+                        <p>Transforma la corriente continua (DC) generada por los paneles en corriente alterna (AC), que es la forma de electricidad que usamos en nuestros hogares y que la red eléctrica utiliza.</p>
+                        <a href="inversor_solar.html" class="btn-primary">Ver más</a>
+                    </div>
+                    <div class="component-item">
+                        <img src="imagenes/BateríasAlmacenamiento.jpg" alt="Icono Batería">
+                        <h4>Baterías de Almacenamiento</h4>
+                        <p>Almacenan el exceso de energía producido durante las horas de sol para ser utilizada por la noche o en días nublados. Imprescindibles para sistemas aislados de la red.</p>
+                        <a href="baterias_almacenamiento.html" class="btn-primary">Ver más</a>
+                    </div>
+                    <div class="component-item">
+                        <img src="imagenes/estructurasMontaje.jpg" alt="Icono Estructura">
+                        <h4>Estructuras de Montaje</h4>
+                        <p>Soportan y fijan los paneles solares de forma segura al techo o al suelo, optimizando su orientación e inclinación.</p>
+                        <a href="estructuras_montaje.html" class="btn-primary">Ver más</a>
+                    </div>
+                    <div class="component-item">
+                        <img src="imagenes/MedidorBidireccional.jpg" alt="Icono Medidor Bidireccional">
+                        <h4>Medidor Bidireccional (Sistemas Conectados a Red)</h4>
+                        <p>Registra la electricidad consumida de la red y la electricidad excedente que tu sistema solar inyecta a la red pública.</p>
+                        <a href="medidor_bidireccional.html" class="btn-primary">Ver más</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ventajas" class="info-section dark-bg">
+            <div class="container">
+                <h2>Ventajas y Desafíos de la Energía Solar</h2>
+                <div class="advantages-challenges">
+                    <div class="list-section">
+                        <h3>Ventajas</h3>
+                        <ul>
+                            <li><i class="fas fa-check icon check"></i> Fuente de energía 100% limpia y renovable.</li>
+                            <li><i class="fas fa-check icon check"></i> Reduce significativamente la factura de electricidad.</li>
+                            <li><i class="fas fa-check icon check"></i> Bajo mantenimiento y larga vida útil de los equipos.</li>
+                            <li><i class="fas fa-check icon check"></i> Contribuye a la independencia y seguridad energética.</li>
+                            <li><i class="fas fa-check icon check"></i> Modular y escalable, adaptable a diferentes necesidades.</li>
+                            <li><i class="fas fa-check icon check"></i> Reduce la huella de carbono y las emisiones contaminantes.</li>
+                        </ul>
+                    </div>
+                    <div class="list-section">
+                        <h3>Desafíos</h3>
+                        <ul>
+                            <li><i class="fas fa-times icon cross"></i> Intermitencia: la generación depende de la luz solar (día/noche, clima).</li>
+                            <li><i class="fas fa-times icon cross"></i> Costo inicial de inversión para la instalación.</li>
+                            <li><i class="fas fa-times icon cross"></i> Necesidad de espacio suficiente para la instalación de paneles.</li>
+                            <li><i class="fas fa-times icon cross"></i> Eficiencia de conversión que varía según tecnología y temperatura.</li>
+                            <li><i class="fas fa-times icon cross"></i> El almacenamiento de energía requiere la integración de baterías.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Proyecto de Energía Solar. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    </body>
+</html>

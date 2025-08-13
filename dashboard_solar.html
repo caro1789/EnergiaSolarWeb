@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Solar - Energía Renovable</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html">Inicio Solar</a>
+                <a href="calculadora_solar.html">Calculadora Solar</a>
+                <a href="dashboard_solar.html" class="active">Dashboard Solar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h2>Visualización de Gráficos de Producción</h2>
+        <div class="graficos-container">
+            <!-- Contenedor para el Gráfico de Barras -->
+            <div class="chart-card">
+                <h3>Gráfico de Barras: Producción de Energía</h3>
+                <canvas id="graficoBarras"></canvas>
+            </div>
+
+            <!-- Contenedor para el Gráfico de Torta -->
+            <div class="chart-card">
+                <h3>Gráfico de Torta: Distribución de la Producción</h3>
+                <canvas id="graficoTorta"></canvas>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Proyecto de Energía Solar. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>
